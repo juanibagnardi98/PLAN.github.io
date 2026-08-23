@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GALA-LIDERAZGO</title>
+    <link rel="icon" href="./GALA.PNG" type="image/png">
+    <style>
+        :root {
+            --bg-dark: #1a120d;
+            --panel: rgba(255, 251, 246, 0.82);
+            --panel-strong: rgba(255, 251, 246, 0.92);
+            --primary: #9c6b3f;
+            --primary-dark: #4c2d1d;
+            --accent: #d7b58a;
+            --text: #2d241f;
+            --muted: #5d4c42;
+            --shadow: 0 18px 36px rgba(25, 18, 14, 0.18);
+            --success: #25d366;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background:
+                linear-gradient(rgba(26, 18, 11, 0.18), rgba(26, 18, 11, 0.22)),
+                url('./GALA.PNG.jpg') center center / cover no-repeat fixed;
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px 96px;
+            background-color: var(--bg-dark);
+        }
+
+        main {
+            width: min(820px, 100%);
+        }
+
+        .card {
+            background: var(--panel-strong);
+            border: 1px solid rgba(156, 107, 63, 0.18);
+            box-shadow: var(--shadow);
+            border-radius: 26px;
+            padding: 28px 24px 22px;
+            text-align: center;
+            backdrop-filter: blur(2px);
+        }
+
+        .brand {
+            display: inline-block;
+            margin-bottom: 10px;
+            padding: 8px 16px;
+            border-radius: 999px;
+            background: rgba(156, 107, 63, 0.08);
+            border: 1px solid rgba(156, 107, 63, 0.14);
+            color: var(--primary-dark);
+            font-size: 0.82rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            color: var(--primary-dark);
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            letter-spacing: 0.05em;
+            line-height: 1.1;
+        }
+
+        .subtitle {
+            margin: 0 0 22px;
+            color: var(--muted);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        video {
+            width: min(100%, 560px);
+            height: auto;
+            aspect-ratio: 16 / 9;
+            border-radius: 16px;
+            display: block;
+            margin: 0 auto;
+            border: 3px solid var(--accent);
+            background: #000;
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+        }
+
+        .social-bar {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            z-index: 999;
+        }
+
+        .social-link {
+            width: 62px;
+            height: 62px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .social-link:hover {
+            transform: translateY(-2px);
+        }
+
+        .social-link img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .linktree-float {
+            background: #fff;
+            border: 2px solid rgba(0, 0, 0, 0.06);
+            color: var(--primary-dark);
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+        }
+
+        .instagram-float {
+            background: #fff;
+        }
+
+        .whatsapp-float {
+            background: var(--success);
+            box-shadow: 0 10px 22px rgba(37, 211, 102, 0.35);
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 24px 14px 90px;
+            }
+
+            .card {
+                padding: 20px 16px 18px;
+            }
+
+            .brand {
+                letter-spacing: 0.08em;
+            }
+
+            .social-bar {
+                right: 14px;
+                bottom: 18px;
+                gap: 10px;
+            }
+
+            .social-link {
+                width: 54px;
+                height: 54px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="card">
+            <span class="brand">Gala Liderazgo</span>
+            <h1>GALA LIDERAZGO</h1>
+            <p class="subtitle">Inspiración, liderazgo y presencia.</p>
+
+            <video controls preload="metadata">
+              <source src="./video.mp4" type="video/mp4">
+              Tu navegador no soporta videos HTML5.
+            </video>
+        </div>
+    </main>
+
+    <div class="social-bar" aria-label="Enlaces sociales">
+        <a class="social-link linktree-float" href="https://linktr.ee/galaliderazgo?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAadUo5rpDIvydn40szv69tzIiLQYnmzOfURze-FAjmV_wvXBd_r4mFOa8rFDFQ_aem_fIVioW6u3UOYZBo_6-w5vw" target="_blank" rel="noopener noreferrer" aria-label="Linktree">LT</a>
+
+        <a class="social-link instagram-float" href="https://www.instagram.com/galaliderazgo/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <img src="./ig.png" alt="Instagram" />
+        </a>
+
+        <a class="social-link whatsapp-float" href="https://wa.me/5493424326909" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <img src="./wsp.png" alt="WhatsApp" />
+        </a>
+    </div>
+</body>
+</html>
